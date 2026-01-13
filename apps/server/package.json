@@ -1,0 +1,45 @@
+{
+	"name": "server",
+	"version": "1.0.0",
+	"scripts": {
+		"dev": "npm run dev:api",
+		"dev:api": "nodemon --exec ts-node src/server.ts",
+		"dev:worker": "nodemon --exec ts-node src/workers/index.ts",
+		"build": "tsc",
+		"start": "npm run start:api",
+		"start:api": "node dist/server.js",
+		"start:worker": "node dist/workers/index.js",
+		"lint": "eslint . --ext .ts",
+		"test": "jest",
+		"test:jobs": "jest test/jobs.test.ts",
+		"test:task": "jest test/task.test.ts",
+		"test:candidates": "jest test/candidates.test.ts"
+	},
+	"dependencies": {
+		"@google/genai": "^1.35.0",
+		"@recruiting/shared": "*",
+		"apify-client": "^2.21.0",
+		"axios": "^1.13.2",
+		"bullmq": "^4.16.2",
+		"cors": "^2.8.5",
+		"dotenv": "^16.3.1",
+		"express": "^4.18.2",
+		"groq-sdk": "^0.37.0",
+		"mongoose": "^8.0.3",
+		"redis": "^5.10.0",
+		"zod": "^3.22.4"
+	},
+	"devDependencies": {
+		"@types/cors": "^2.8.17",
+		"@types/express": "^4.17.21",
+		"@types/jest": "^29.5.11",
+		"@types/node": "^20.10.4",
+		"@types/supertest": "^2.0.16",
+		"jest": "^29.7.0",
+		"nodemon": "^3.0.2",
+		"supertest": "^6.3.3",
+		"ts-jest": "^29.1.1",
+		"ts-node": "^10.9.1",
+		"typescript": "^5.2.2"
+	}
+}

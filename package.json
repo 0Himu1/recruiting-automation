@@ -1,0 +1,26 @@
+{
+	"name": "recruiting-automation",
+	"version": "1.0.0",
+	"private": true,
+	"workspaces": [
+		"apps/*",
+		"packages/*"
+	],
+	"scripts": {
+		"build": "npm run build --workspaces --if-present",
+		"dev": "concurrently \"npm run dev:client\" \"npm run dev:api\" \"npm run dev:worker\"",
+		"dev:client": "npm run dev --workspace=client",
+		"dev:api": "npm run dev:api --workspace=server",
+		"dev:worker": "npm run dev:worker --workspace=server",
+		"lint": "npm run lint --workspaces --if-present",
+		"format": "prettier --write \"**/*.{ts,tsx,md}\"",
+		"test": "npm run test --workspaces --if-present"
+	},
+	"devDependencies": {
+		"@types/node": "^22.10.2",
+		"concurrently": "^9.2.1",
+		"prettier": "^3.4.2",
+		"typescript": "^5.7.2"
+	},
+	"packageManager": "npm@10.0.0"
+}

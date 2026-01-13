@@ -1,0 +1,62 @@
+[
+	{
+		"title": "Senior Frontend Engineer",
+		"description": "We are looking for an experienced React developer.",
+		"requirements": ["React", "TypeScript", "Tailwind CSS"],
+		"status": "open"
+	},
+	{
+		"title": "Backend Developer",
+		"description": "Node.js expert needed.",
+		"requirements": ["Node.js", "Express", "MongoDB"],
+		"status": "open"
+	},
+	{
+		"title": "Full Stack Developer",
+		"description": "Join our dynamic team.",
+		"requirements": ["React", "Node.js", "AWS"],
+		"status": "open"
+	},
+	{
+		"title": "DevOps Engineer",
+		"description": "Infrastructure as code enthusiast.",
+		"requirements": ["Terraform", "Docker", "Kubernetes"],
+		"status": "open"
+	},
+	{
+		"title": "Product Manager",
+		"description": "Lead our product vision.",
+		"requirements": ["Agile", "Scrum", "Jira"],
+		"status": "open"
+	},
+	{
+		"title": "UI/UX Designer",
+		"description": "Create beautiful interfaces.",
+		"requirements": ["Figma", "Adobe XD", "User Research"],
+		"status": "open"
+	},
+	{
+		"title": "QA Engineer",
+		"description": "Ensure software quality.",
+		"requirements": ["Selenium", "Jest", "Cypress"],
+		"status": "open"
+	},
+	{
+		"title": "Data Scientist",
+		"description": "Analyze complex datasets.",
+		"requirements": ["Python", "Pandas", "Machine Learning"],
+		"status": "open"
+	},
+	{
+		"title": "Mobile Developer",
+		"description": "Build iOS and Android apps.",
+		"requirements": ["React Native", "Swift", "Kotlin"],
+		"status": "open"
+	},
+	{
+		"title": "Security Specialist",
+		"description": "Protect our systems.",
+		"requirements": ["Penetration Testing", "Security Auditing", "OWASP"],
+		"status": "open"
+	}
+]
